@@ -1,0 +1,13 @@
+# Core numerical / image stack
+numpy<2
+pillow
+opencv-python-headless
+
+# Face detection (MTCNN) + FaceNet embeddings (Keras/TensorFlow)
+tensorflow-cpu==2.15.*
+mtcnn
+keras-facenet
+
+# Classifier + persistence
+scikit-learn
+joblib
